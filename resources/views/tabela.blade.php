@@ -149,14 +149,11 @@ footer {
 
 <body>
     <nav id="top">
-        <img src="{{asset('assets/Paulistao.png')}}" alt="Logo Paulistão" id="logo">
+        <img src="{{asset('assets/img/Paulistao.png')}}" alt="Logo Paulistão" id="logo">
 
 
         <div class="nav-links">
-           <!-- <button onclick="location.href='#campeonato'">CAMPEONATO</button>
-            <button onclick="location.href='#times'">TIMES</button>
-            <button onclick="location.href='#tabela'">TABELA</button>
-            <button onclick="location.href='#formulario'">FORMULÁRIO</button> -->
+
 
             <button onclick="location.href='/'">CAMPEONATO</button>
             <button onclick="location.href='/times'">TIMES</button>

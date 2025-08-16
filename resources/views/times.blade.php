@@ -98,7 +98,7 @@ footer {
 
     <!-- NAVBAR -->
     <nav id="top">
-        <img src="{{asset('assets/Paulistao.png')}}" alt="Logo Paulistão" id="logo">
+        <img src="{{asset('assets/img/Paulistao.png')}}" alt="Logo Paulistão" id="logo">
         <div class="nav-links">
             <button onclick="location.href='/'">CAMPEONATO</button>
             <button onclick="location.href='/times'">TIMES</button>
@@ -117,97 +117,97 @@ footer {
     <section class="clubes-container">
 
         <div class="clube-card">
-            <img src="escudos/corinthians.png" alt="Corinthians">
+            <img src="{{ asset('assets/img/corinthians.png') }}" alt="Corinthians">
             <h3>Corinthians</h3>
             <p>São Paulo</p>
         </div>
 
         <div class="clube-card">
-            <img src="escudos/palmeiras.png" alt="Palmeiras">
+            <img src="{{ asset('assets/img/palmeiras.png') }}" alt="Palmeiras">
             <h3>Palmeiras</h3>
             <p>São Paulo</p>
         </div>
 
         <div class="clube-card">
-            <img src="escudos/santos.png" alt="Santos">
+            <img src="{{ asset('assets/img/santos.png') }}" alt="Santos">
             <h3>Santos</h3>
             <p>Santos</p>
         </div>
 
         <div class="clube-card">
-            <img src="escudos/sao paulo.png" alt="São Paulo">
+            <img src="{{ asset('assets/img/sao_paulo.png') }}" alt="São Paulo">
             <h3>São Paulo</h3>
             <p>São Paulo</p>
         </div>
 
         <div class="clube-card">
-            <img src="escudos/agua santa.png" alt="Água Santa">
+            <img src="{{ asset('assets/img/agua_santa.png') }}" alt="Água Santa">
             <h3>Água Santa</h3>
             <p>Diadema</p>
         </div>
 
         <div class="clube-card">
-            <img src="escudos/portuguesa.png" alt="Portuguesa">
+            <img src="{{ asset('assets/img/portuguesa.png') }}" alt="Portuguesa">
             <h3>Portuguesa</h3>
             <p>São Paulo</p>
         </div>
 
         <div class="clube-card">
-            <img src="escudos/mirassol.png" alt="Mirassol">
+            <img src="{{ asset('assets/img/mirassol.png') }}" alt="Mirassol">
             <h3>Mirassol</h3>
             <p>Mirassol</p>
         </div>
 
         <div class="clube-card">
-            <img src="escudos/inter.png" alt="Inter de Limeira">
+            <img src="{{ asset('assets/img/inter.png') }}" alt="Inter de Limeira">
             <h3>Inter de Limeira</h3>
             <p>Limeira</p>
         </div>
 
         <div class="clube-card">
-            <img src="escudos/bragantino.png" alt="RB Bragantino">
+            <img src="{{ asset('assets/img/bragantino.png') }}" alt="RB Bragantino">
             <h3>RB Bragantino</h3>
             <p>Bragança Paulista</p>
         </div>
 
         <div class="clube-card">
-            <img src="escudos/ponte.png" alt="Ponte Preta">
+            <img src="{{ asset('assets/img/ponte.png') }}" alt="Ponte Preta">
             <h3>Ponte Preta</h3>
             <p>Campinas</p>
         </div>
 
         <div class="clube-card">
-            <img src="escudos/guarani.png" alt="Guarani">
+            <img src="{{ asset('assets/img/guarani.png') }}" alt="Guarani">
             <h3>Guarani</h3>
             <p>Campinas</p>
         </div>
 
         <div class="clube-card">
-            <img src="escudos/velo.png" alt="Velo Clube">
+            <img src="{{ asset('assets/img/velo.png') }}" alt="Velo Clube">
             <h3>Velo Clube</h3>
             <p>Rio Claro</p>
         </div>
 
         <div class="clube-card">
-            <img src="escudos/novorizontino.png" alt="Novorizontino">
+            <img src="{{ asset('assets/img/novorizontino.png') }}" alt="Novorizontino">
             <h3>Novorizontino</h3>
             <p>Novorizonte</p>
         </div>
 
         <div class="clube-card">
-            <img src="escudos/botafogo.png" alt="Botafogo-SP">
+            <img src="{{ asset('assets/img/botafogo.png') }}" alt="Botafogo-SP">
             <h3>Botafogo-SP</h3>
             <p>Ribeirão Preto</p>
         </div>
 
         <div class="clube-card">
-            <img src="escudos/sao bernardo.png" alt="São Bernardo">
+            <img src="{{ asset('assets/img/sao_bernardo.png') }}" alt="São Bernardo">
             <h3>São Bernardo</h3>
             <p>São Bernardo do Campo</p>
         </div>
 
         <div class="clube-card">
-            <img src="escudos/noroeste.png" alt="Noroeste">
+            <img src=" {{ asset('assets/img/noroeste.png') }}" alt="Noroeste">
             <h3>Noroeste</h3>
             <p>Baixada Santista</p>
         </div>

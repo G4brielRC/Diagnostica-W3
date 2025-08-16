@@ -71,38 +71,39 @@ nav {
    BANNER
 ========================= */
 .banner {
-    width: 100%;
-    height: 600px; 
     position: relative;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    text-align: center;
-    color: #fff;
- 
-    background-image: url('banner.png'); 
-    background-size: cover; 
-    background-position: center; 
-    background-repeat: no-repeat; 
+    width: 100%;
+    height: 600px; /* altura fixa como estava antes */
+    overflow: hidden;
+}
+
+.banner-img {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover; /* faz a imagem cobrir a div inteira */
+    z-index: 0;
 }
 
 .banner-content {
     position: relative;
-    z-index: 1;
-    color: white;
-    padding: 20px;
-    border-radius: 10px;
-    max-width: 80%;
+    z-index: 1; /* coloca o texto acima da imagem */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100%;
 }
-
 
 .banner-text {
     font-size: 3rem;
     font-weight: bold;
-    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+    color: white;
+    text-shadow: 2px 2px 6px rgba(0,0,0,0.7);
     text-align: center;
-    margin-bottom: 10px;
 }
+
 
 .conteudo {
     width: 90%;
@@ -186,7 +187,7 @@ footer {
 <body>
   
     <nav id="top">
-        <img src="{{asset('assets/Paulistao.png')}}" alt="Logo Paulistão" id="logo">
+        <img src="{{asset('assets/img/Paulistao.png')}}" alt="Logo Paulistão" id="logo">
     
 
         <div class="nav-links">
@@ -207,11 +208,13 @@ footer {
     
     <!-- Na seção do banner, substitua por: -->
     <section class="banner">
-        <div class="banner-content">
-            <img src="" alt="">
-            <p class="banner-text">PAULISTÃO Sicredi 2025</p>
-        </div>
-    </section>
+    <img src="{{ asset('assets/img/banner.png') }}" alt="Banner Paulistão 2025" class="banner-img">
+    <div class="banner-content">
+        <p class="banner-text">PAULISTÃO Sicredi 2025</p>
+    </div>
+</section>
+
+
     <hr>
 
     <main class="conteudo">
@@ -223,7 +226,7 @@ footer {
             Seu atual campeão é o Corinthians, vencedor da edição de 2025, quando conquistou seu trigésimo primeiro
             título na competição.</p>
 
-        <img id="imagem-conteudo" src="campeao.webp" alt="xxx">
+        <img id="imagem-conteudo" src="{{ asset('assets/img/campeao.webp') }}" alt="xxx">
         <p id="subtitulo">Corinthians erguendo a taça após derrotar o rival Palmeiras na final do Campeonato Paulista</p>
     </main>
 
